@@ -1,0 +1,1 @@
+The Exam Study Companion (ESC) is for students who want to improve on their grades by quizzing themselves through flashcards. ESC is a command line-based application, giving it a simple, no frills user interface that is easy to use.
