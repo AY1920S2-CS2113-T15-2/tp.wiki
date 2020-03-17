@@ -1,11 +1,11 @@
 User Stories / More Details: https://docs.google.com/spreadsheets/d/1iAeYKhwKj2MKtfRDK-YPPZfHYuDgmHjsVdDstPAD9uw/edit?usp=sharing
 
 User Stories completed in v2.0:
-* 1 <> 11 <> 19
+* 1 <> 11 <> 19 Issue#43
 * 2 <> 4 Issue#40
 * 8 Issue#41
-* 9 <> 14 <> 18
-* 20 <> 17 Issue#42
+* 9 <> 14 <> 18 Issue#44
+* (tbc) 20 <> 17 Issue#42
 
 **Overall v2.0 distribution**
 * Alex
