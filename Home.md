@@ -16,6 +16,12 @@
     * add
     * delete
     * list
+  * UI
+    * List subjects
+    * List cards by subject
+    * List scores by subject
+    * Show updated list of cards post card deletion
+    * Show updated list of subjects post subject deletion
 * Kezia
   * Overall merger (merge conflicts etc)
   * Update UI prints fancy (where needed)
