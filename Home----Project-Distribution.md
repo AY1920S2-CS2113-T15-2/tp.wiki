@@ -40,7 +40,7 @@ User Stories to be completed:
   * Update UI prints fancy (where needed)
   * #41 Storage
     * SubjectList -> Subject -> Cards || -> Scores
-    * Download other packs (v3.0)
+  * #42 Download other packs (v2.0-v3.0)
   * JUnit, EscException messages
 
 **v2.0 classes & packages**
