@@ -1,3 +1,34 @@
+** Overall v2.0 distribution**
+- Alex
+	- New commands ( e.g. add s/bio q/qn a/ans, listsubject- list all subjects, etc --> refer to user stories)
+	- Update Parser
+- Jeremias
+	- ScoreList
+	        - list of past test scores 
+	        - getAvg() - average of all test scores
+	        - add() - add new test score
+	- Quiz
+	        - keep track of number of correct answers
+	        - allow users to self mark if correct/wrong
+	- Date reminders of upcoming dates (half v2.0)
+- Jeremy
+	- SubjectList containing all subjects
+	        - add
+	        - delete
+	        - list
+- Kezia
+	- Overall merger (merge conflicts etc)
+	- Update UI prints fancy (where needed)
+	- Storage
+	        - SubjectList -> Subject -> Cards || -> Scores
+	- Download other packs (v3.0)
+
+**v2.0 classes & packages**
+- Quiz, UI, Storage, Card, CardList-->Subject, Parser {CommandParser, QuizParser, etc.}
+- **NEW** SubjectList, ScoreList
+
+===================================================================================
+
 **Overall v1.0 distribution**
 - Alex
 	- Add / Delete card (Parser / CommandParser)
@@ -14,6 +45,6 @@
 	- General Main structure
 	- Storage
 
-**Current classes & packages**
+**v1.0 classes & packages**
 - Quiz, UI, Storage, Card, CardList, Parser {CommandParser, QuizParser}
 - Parser
