@@ -20,7 +20,7 @@ User Stories to be completed:
   * Quiz #41
     * keep track of number of correct answers
     * allow users to self mark if correct/wrong
-    * Date reminders of upcoming dates (half v2.0) #43
+  * Date reminders of upcoming dates (half v2.0) #43
   * UI #44
     * List scores by subject
   * JUnit, EscException messages
