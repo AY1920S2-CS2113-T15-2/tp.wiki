@@ -1,4 +1,4 @@
-** Overall v2.0 distribution**
+**Overall v2.0 distribution**
 - Alex
 	- New commands ( e.g. add s/bio q/qn a/ans, listsubject- list all subjects, etc --> refer to user stories)
 	- Update Parser
