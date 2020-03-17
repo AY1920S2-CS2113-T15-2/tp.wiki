@@ -1,5 +1,12 @@
 User Stories / More Details: https://docs.google.com/spreadsheets/d/1iAeYKhwKj2MKtfRDK-YPPZfHYuDgmHjsVdDstPAD9uw/edit?usp=sharing
 
+User Stories completed in v2.0:
+* 1 <> 11 <> 19
+* 2 <> 4 Issue#40
+* 8 Issue#41
+* 9 <> 14 <> 18
+* 20 <> 17 Issue#42
+
 **Overall v2.0 distribution**
 * Alex
   * New commands ( e.g. add s/bio q/qn a/ans, listsubject- list all subjects, etc --> refer to user stories)
