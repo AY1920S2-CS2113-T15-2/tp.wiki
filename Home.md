@@ -11,6 +11,8 @@
     * keep track of number of correct answers
     * allow users to self mark if correct/wrong
     * Date reminders of upcoming dates (half v2.0)
+  * UI
+    * List scores by subject
 * Jeremy
   * SubjectList containing all subjects
     * add
@@ -19,7 +21,6 @@
   * UI
     * List subjects
     * List cards by subject
-    * List scores by subject
     * Show updated list of cards post card deletion
     * Show updated list of subjects post subject deletion
 * Kezia
