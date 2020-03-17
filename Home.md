@@ -8,8 +8,8 @@ User Stories to be completed:
 * (tbc) 20 <> 17 Issue#42 Import cards v2.0-v3.0
 
 **Overall v2.0 distribution**
-* Alex #41 #40
-  * New commands ( e.g. add s/bio q/qn a/ans, listsubject- list all subjects, etc --> refer to user stories)
+* Alex 
+  * New commands ( e.g. add s/bio q/qn a/ans, listsubject- list all subjects, etc --> refer to user stories) #41 #40
     * Update Parser
   * JUnit, EscException messages
 * Jeremias
