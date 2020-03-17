@@ -1,3 +1,5 @@
+User Stories / More Details: https://docs.google.com/spreadsheets/d/1iAeYKhwKj2MKtfRDK-YPPZfHYuDgmHjsVdDstPAD9uw/edit?usp=sharing
+
 **Overall v2.0 distribution**
 * Alex
   * New commands ( e.g. add s/bio q/qn a/ans, listsubject- list all subjects, etc --> refer to user stories)
