@@ -2,6 +2,7 @@
 * Alex
   * New commands ( e.g. add s/bio q/qn a/ans, listsubject- list all subjects, etc --> refer to user stories)
   * Update Parser
+  * JUnit, EscException messages
 * Jeremias
   * ScoreList
     * list of past test scores 
@@ -13,6 +14,7 @@
     * Date reminders of upcoming dates (half v2.0)
   * UI
     * List scores by subject
+  * JUnit, EscException messages
 * Jeremy
   * SubjectList containing all subjects
     * add
@@ -23,18 +25,20 @@
     * List cards by subject
     * Show updated list of cards post card deletion
     * Show updated list of subjects post subject deletion
+  * JUnit, EscException messages
 * Kezia
   * Overall merger (merge conflicts etc)
   * Update UI prints fancy (where needed)
   * Storage
     * SubjectList -> Subject -> Cards || -> Scores
     * Download other packs (v3.0)
+  * JUnit, EscException messages
 
 **v2.0 classes & packages**
 - Quiz, UI, Storage, Card, CardList-->Subject, Parser {CommandParser, QuizParser, etc.}
 - **NEW** SubjectList, ScoreList
 
-===================================================================================
+===============================================================
 
 **Overall v1.0 distribution**
 - Alex
