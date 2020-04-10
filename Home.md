@@ -3,8 +3,7 @@ User Stories / More Details: https://docs.google.com/spreadsheets/d/1iAeYKhwKj2M
 User Stories to be completed:
 * Issue#40 2 <> 4 Find flashcards by Subject v2.0
 * Issue#41 8 Determine subject scores v2.0
-* Issue#42 (tbc) 20 <> 17 Import cards v2.0-v3.0
-* Issue#43 1 <> 11 <> 19 Save exam dates/deadlines v2.0.5
+* Issue#43 1 <> 11 <> 19 Save event dates/deadlines v2.0-v2.1
 * Issue#44 9 <> 14 <> 18 View past test history v2.0
 
 **Overall v2.0 distribution**
@@ -20,7 +19,10 @@ User Stories to be completed:
   * #41 Quiz
     * keep track of number of correct answers
     * allow users to self mark if correct/wrong
-  * #43 Date reminders of upcoming dates (v2.0.5)
+  * #43 Events (v2.0-2.1)
+    * Show list of events & variations of display
+    * Add events
+    * Delete events
   * #44 UI
     * List scores by subject
   * JUnit, EscException messages
@@ -37,16 +39,20 @@ User Stories to be completed:
   * JUnit, EscException messages
 * Kezia
   * Overall merger (merge conflicts etc)
-  * Update UI prints fancy (where needed)
+  * Update UI to prints 'fancy-ly' (where needed)
   * #41 Storage
-    * SubjectList -> Subject -> Cards || -> Scores
-  * #42 Download other packs (v2.0-v3.0)
+    * SubjectList -> Subject -> CardList -> Cards || -> Scores
+  * #43 Ensure Storage compatibility with Event (v2.0-2.1)
+    * * SubjectList -> Subject -> CardList -> Cards || ScoreList -> Scores || Event
   * JUnit, EscException messages
 
 **v2.0 classes & packages**
-- Quiz, UI, Storage, Card, CardList-->Subject, Parser {CommandParser, QuizParser, etc.}
-- **NEW** SubjectList, ScoreList
+- Quiz, UI, Storage, Card, CardList, Parser {CommandParser, QuizParser, etc.}
+- **NEW** Subject, SubjectList, ScoreList
+- Update structure of CardList to have additional Subject wrapper
 
+**v2.1 classes**
+- **NEW** Event
 ===============================================================
 
 **Overall v1.0 distribution**
